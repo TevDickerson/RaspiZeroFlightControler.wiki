@@ -44,7 +44,10 @@ ssh <username>@<hostname>.local
 
 ```
 
-
+15. update pi
+```
+sudo apt update && apt upgrade
+```
 
 
 
