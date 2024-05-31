@@ -9,9 +9,29 @@ This is a setup configuration for a Raspberry Pi 2W using a unix based host devi
 3. Choose Operating System and Navigate to Ubuntu Server 20.04 LTS (64 bit)
 4. Setup Configuration setting and allow for ssh and remember hostname and username
 5. Burn Image to Micro SD Card
-6. Update cmdline.txt file
+6. Update cmdline.txt file after rootwait
+```
+modules-load=dwc2,g_ether
+```
 7. Update config.txt file
+```
+# Config settings specific to arm64
+arm_64bit=1
+dtoverlay=dwc2
+dtoverlay=dwc2,dr_mode=peripheral
+```
 8. Update network-config
+```
+version: 2
+ethernets:
+  eth0:
+    dhcp4: true
+    optional: true
+  usb0:
+    dhcp4: false
+    optional: true
+    addresses:[10.55.0.1/29]
+```
 9. create ssh file
 10. load micro sd card into pi
 11. Go to network settings on host computer and setup RNDIS/Ethernet Gadget device
