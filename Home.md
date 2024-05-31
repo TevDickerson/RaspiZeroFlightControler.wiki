@@ -9,6 +9,8 @@ This is a setup configuration for a Raspberry Pi 2W using a unix based host devi
 3. Choose Operating System and Navigate to Ubuntu Server 20.04 LTS (64 bit)
 4. Setup Configuration setting and allow for ssh and remember hostname and username
 6. Burn Image to Micro SD Card
+
+18. Navigate to system-boot folder
 5. Update cmdline.txt file after rootwait
 ```
 modules-load=dwc2,g_ether
@@ -26,14 +28,14 @@ https://en.wikipedia.org/wiki/USB_On-The-Go
 
 
 
-2. Update config.txt file
+7. Update config.txt file
 ```
 # Config settings specific to arm64
 arm_64bit=1
 dtoverlay=dwc2
 dtoverlay=dwc2,dr_mode=peripheral
 ```
-2. Update network-config
+8. Update network-config
 ```
 version: 2
 ethernets:
@@ -45,11 +47,11 @@ ethernets:
     optional: true
     addresses:[10.55.0.1/29]
 ```
-2. create ssh file
+9. create ssh file
 ```
 touch ssh 
 ```
-2. load micro sd card into pi
+10. load micro sd card into pi
 11. Go to network settings on host computer and setup RNDIS/Ethernet Gadget device
 12. Configure network for ipv4 manually and use 10.55.0.1/29
 13. Configure network for ipv6 for link-local only
@@ -74,7 +76,7 @@ sudo touch /etc/cloud/cloud-init.disabled
 
 current tool on UBUNTU Server 20.04 LTS (64 bit) is 
 
-18.  
+  
 
 
 
