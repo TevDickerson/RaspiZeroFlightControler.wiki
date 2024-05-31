@@ -94,6 +94,8 @@ cd /etc/systemd/network
 ```
 sudo nano 00-usb0.network
 ``` 
+Include configuration into the file
+
 ```
 [Match]
 Name=usb0
@@ -107,4 +109,9 @@ RouteMetric=100
 UseMTU=true
 ```
 
+22. Reboot pi
+```
+sudo reboot
+```
 
+You should be able to connect to the pi using ssh via usb
