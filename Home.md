@@ -7,9 +7,24 @@ This is a setup configuration for a Raspberry Pi 2W using a unix based host devi
 1. Install RaspberryPi Imager software
 2. Choose RapberryPi device to setup
 3. Choose Operating System and Navigate to Ubuntu Server 20.04 LTS (64 bit)
-4. Setup Configuration setting and remember hostname and username
-5. burn Image to Micro SD Card
-6. 
+4. Setup Configuration setting and allow for ssh and remember hostname and username
+5. Burn Image to Micro SD Card
+6. Update cmdline.txt file
+7. Update config.txt file
+8. Update network-config
+9. create ssh file
+10. load micro sd card into pi
+11. Go to network settings on host computer and setup RNDIS/Ethernet Gadget device
+12. Configure network for ipv4 manually and use 10.55.0.1/29
+13. Configure network for ipv6 for link-local only
+14. Check if pi is connected to host
+15. ssh using 
+``` 
+ssh <username>@<hostname>.local
+
+```
+
+
 
 
 
