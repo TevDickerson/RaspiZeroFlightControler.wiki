@@ -74,9 +74,37 @@ sudo touch /etc/cloud/cloud-init.disabled
 
 17. Using a network management tool setup configure network. Otherwise you will not be able to reconnect
 
-current tool on UBUNTU Server 20.04 LTS (64 bit) is 
+current tool on UBUNTU Server 20.04 LTS (64 bit) is systemd-networkd
 
-  
+18. run 
+```
+networkctl
+```
+Make sure usb0 is an option
 
+19. Notice network is reconfigured for dhcp4 
+Ive been able to find configurations in Link File: and Network File:
+
+20. Navigate to 
+```
+cd /etc/systemd/network
+```
+
+21. Create configuration file for usb0
+```
+sudo nano 00-usb0.network
+``` 
+```
+[Match]
+Name=usb0
+
+[Network]
+DHCP=ipv4
+LinkLocalAddressing=ipv6
+
+[DHCP]
+RouteMetric=100
+UseMTU=true
+```
 
 
