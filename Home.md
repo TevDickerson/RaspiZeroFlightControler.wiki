@@ -1,4 +1,4 @@
-Welcome to the RaspiZeroFlightControler wiki! 
+Welcome to the RaspiZero2FlightControler wiki! 
 
 This is a setup configuration for a Raspberry Pi 2W using a unix based host device. 
 
@@ -6,10 +6,10 @@ This is a setup configuration for a Raspberry Pi 2W using a unix based host devi
 
 1. Install RaspberryPi Imager software
 2. Choose RapberryPi device to setup
-3. Choose Operating System and Navigate to Ubuntu Server 20.04 LTS (64 bit)
-4. Setup Configuration setting and allow for ssh and remember hostname and username
-5. Burn Image to Micro SD Card
-6. Update cmdline.txt file after rootwait
+2. Choose Operating System and Navigate to Ubuntu Server 20.04 LTS (64 bit)
+2. Setup Configuration setting and allow for ssh and remember hostname and username
+2. Burn Image to Micro SD Card
+2. Update cmdline.txt file after rootwait
 ```
 modules-load=dwc2,g_ether
 ```
@@ -26,15 +26,14 @@ https://en.wikipedia.org/wiki/USB_On-The-Go
 
 
 
-
-7. Update config.txt file
+2. Update config.txt file
 ```
 # Config settings specific to arm64
 arm_64bit=1
 dtoverlay=dwc2
 dtoverlay=dwc2,dr_mode=peripheral
 ```
-8. Update network-config
+2. Update network-config
 ```
 version: 2
 ethernets:
@@ -46,8 +45,11 @@ ethernets:
     optional: true
     addresses:[10.55.0.1/29]
 ```
-9. create ssh file
-10. load micro sd card into pi
+2. create ssh file
+```
+touch ssh 
+```
+2. load micro sd card into pi
 11. Go to network settings on host computer and setup RNDIS/Ethernet Gadget device
 12. Configure network for ipv4 manually and use 10.55.0.1/29
 13. Configure network for ipv6 for link-local only
@@ -68,7 +70,11 @@ sudo apt update && apt upgrade
 sudo touch /etc/cloud/cloud-init.disabled
 ```
 
-17. Useing a network management tool setup device 
+17. Using a network management tool setup configure network. Otherwise you will not be able to reconnect
+
+current tool on UBUNTU Server 20.04 LTS (64 bit) is 
+
+18.  
 
 
 
