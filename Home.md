@@ -13,11 +13,18 @@ This is a setup configuration for a Raspberry Pi 2W using a unix based host devi
 ```
 modules-load=dwc2,g_ether
 ```
+
+
+
 g_ether is a driver for allowing usb port to act as an ethernet interface
 
 https://linuxlink.timesys.com/docs/wiki/engineering/HOWTO_Use_USB_Gadget_Ethernet
 
 dwc2 is a driver for using usb_otg or usb on the go functionality. It allows for a device to be treated as a host or a device. 
+https://en.wikipedia.org/wiki/USB_On-The-Go
+
+
+
 
 7. Update config.txt file
 ```
