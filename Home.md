@@ -49,6 +49,11 @@ ssh <username>@<hostname>.local
 sudo apt update && apt upgrade
 ```
 
+16. Remove cloud-init service
+```
+sudo touch /etc/cloud/cloud-init.disabled
+```
+
 
 
 
