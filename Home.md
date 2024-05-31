@@ -13,6 +13,11 @@ This is a setup configuration for a Raspberry Pi 2W using a unix based host devi
 ```
 modules-load=dwc2,g_ether
 ```
+g_ether is a driver for allowing usb port to act as an ethernet interface
+
+https://linuxlink.timesys.com/docs/wiki/engineering/HOWTO_Use_USB_Gadget_Ethernet
+
+
 7. Update config.txt file
 ```
 # Config settings specific to arm64
@@ -54,7 +59,7 @@ sudo apt update && apt upgrade
 sudo touch /etc/cloud/cloud-init.disabled
 ```
 
-
+17. Useing a network management tool setup device 
 
 
 
